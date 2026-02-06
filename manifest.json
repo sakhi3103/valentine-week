@@ -1,0 +1,16 @@
+
+{
+  "short_name": "Valentine",
+  "name": "Valentine Week ❤️",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/833/833472.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fdf2f8",
+  "background_color": "#fdf2f8"
+}
